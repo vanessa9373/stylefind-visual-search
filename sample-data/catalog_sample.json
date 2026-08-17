@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c7742d6899",
+    "category": "dress",
+    "color_name": "rgb(138, 5, 78)",
+    "price": 79.63
+  },
+  {
+    "id": "002b6490f6",
+    "category": "shoes",
+    "color_name": "rgb(29, 48, 28)",
+    "price": 174.02
+  },
+  {
+    "id": "058f24b152",
+    "category": "bag",
+    "color_name": "rgb(77, 63, 18)",
+    "price": 22.47
+  },
+  {
+    "id": "7b28d1b409",
+    "category": "jacket",
+    "color_name": "rgb(21, 52, 121)",
+    "price": 156.47
+  },
+  {
+    "id": "cd1dcd1455",
+    "category": "hat",
+    "color_name": "rgb(141, 137, 25)",
+    "price": 179.81
+  },
+  {
+    "id": "146716f4ef",
+    "category": "dress",
+    "color_name": "rgb(212, 79, 133)",
+    "price": 80.37
+  },
+  {
+    "id": "f5843ffebe",
+    "category": "shoes",
+    "color_name": "rgb(49, 50, 30)",
+    "price": 179.06
+  },
+  {
+    "id": "4df4addf2a",
+    "category": "bag",
+    "color_name": "rgb(153, 109, 51)",
+    "price": 239.95
+  },
+  {
+    "id": "1b2d4adb8c",
+    "category": "jacket",
+    "color_name": "rgb(38, 77, 157)",
+    "price": 37.73
+  },
+  {
+    "id": "572bb95dd3",
+    "category": "hat",
+    "color_name": "rgb(204, 183, 110)",
+    "price": 25.21
+  },
+  {
+    "id": "04ce03d561",
+    "category": "dress",
+    "color_name": "rgb(222, 68, 144)",
+    "price": 103.96
+  },
+  {
+    "id": "1d98aba98f",
+    "category": "shoes",
+    "color_name": "rgb(14, 31, 25)",
+    "price": 160.35
+  },
+  {
+    "id": "09e0b91dee",
+    "category": "bag",
+    "color_name": "rgb(163, 111, 67)",
+    "price": 31.35
+  },
+  {
+    "id": "486cb54bfc",
+    "category": "jacket",
+    "color_name": "rgb(12, 49, 84)",
+    "price": 246.53
+  },
+  {
+    "id": "d52a2898a1",
+    "category": "hat",
+    "color_name": "rgb(192, 148, 37)",
+    "price": 80.32
+  },
+  {
+    "id": "c30c9ad2cc",
+    "category": "dress",
+    "color_name": "rgb(161, 16, 60)",
+    "price": 101.99
+  },
+  {
+    "id": "4675cfb782",
+    "category": "shoes",
+    "color_name": "rgb(46, 33, 47)",
+    "price": 235.11
+  },
+  {
+    "id": "0dd691db45",
+    "category": "bag",
+    "color_name": "rgb(77, 64, 25)",
+    "price": 55.22
+  },
+  {
+    "id": "4c3417f645",
+    "category": "jacket",
+    "color_name": "rgb(12, 30, 89)",
+    "price": 104.17
+  },
+  {
+    "id": "d8a0d4ddaf",
+    "category": "hat",
+    "color_name": "rgb(157, 132, 12)",
+    "price": 175.88
+  }
+]
